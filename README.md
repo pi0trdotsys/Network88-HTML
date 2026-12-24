@@ -1,36 +1,76 @@
-# Network88 Website (Network88-HTML)
+<div align="center">
 
-**Website for the Network88 Android app · Strona internetowa aplikacji Network88 na Androida**
+<img src="images/wifi_icon_rounded.png" width="96" alt="">
 
+# Network88 website
+
+**The website of Network88, an Android app that checks the speed of your internet connection.**
+
+🇬🇧 English · [🇵🇱 Polski](README.pl.md)
+
+[![CI](https://github.com/pi0trdotsys/Network88-HTML/actions/workflows/ci.yml/badge.svg)](https://github.com/pi0trdotsys/Network88-HTML/actions/workflows/ci.yml)
+![HTML, CSS, JavaScript](https://img.shields.io/badge/HTML_·_CSS_·_JavaScript-no_build_step-E34F26?logo=html5&logoColor=white)
 [![License](https://img.shields.io/github/license/pi0trdotsys/Network88-HTML)](LICENSE)
 
-Network88-HTML is a website written in plain HTML, CSS and JavaScript - the site of the [Network88](https://github.com/pi0trdotsys/Network88-Android) Android speed-test app.
+[**The Network88 app**](https://github.com/pi0trdotsys/Network88-Android) · [Report a problem](https://github.com/pi0trdotsys/Network88-HTML/issues)
 
-![Network88 Preview](https://user-images.githubusercontent.com/92042731/271985787-b7759b3c-ea32-46a7-85a6-1358e2de7d59.png)
+</div>
 
-Explore the site live:
+Five plain pages that show what [Network88](https://github.com/pi0trdotsys/Network88-Android) can do, which versions came out and
+how to get in touch. They are written by hand in HTML, CSS and JavaScript, without a framework or a build step, so you can open them
+straight from the folder. The site is in English.
 
-🔗 [Visit Network88](http://network88.000.pe/)
+## Screenshots
+
+| Home page | Features | Releases |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/index.png" width="270" alt="Home page with the Network88 icon, a clock at the top and the menu"> | <img src="docs/screenshots/features.png" width="270" alt="Features page with the menu bar and a list of what the app can measure"> | <img src="docs/screenshots/releases.png" width="270" alt="Releases page with a table of versions, dates and changes"> |
 
 ## Features
 
-- Static multi-page site: `index.html`, `features.html`, `releases.html`, `about-us.html`, `contact.html`
-- Styling in `css/network88.css`, small scripts in `js/` (`Date.js`, `SwapIcon.js`)
-- App icons and store/GitHub badges in `images/`
-
-## Tech stack
-
-- HTML, CSS, vanilla JavaScript (no build step)
-- Google Fonts: Roboto Mono and VT323
+- **Five pages**: the home page, the features of the app, its releases, information about the project and contact details.
+- **A clock**: the home page shows the current time and date and updates them every second.
+- **A moving icon**: the Wi-Fi sign on the home page changes in a loop, like a signal that comes and goes.
+- **A video of the app**: the features page plays a short preview from YouTube.
+- **Nothing to build**: every page is a plain file that opens in any browser.
 
 ## Getting started
 
-No build or install is needed - clone the repository and open `index.html` in a browser, or visit the live site linked above.
+### Install
+
+```bash
+git clone https://github.com/pi0trdotsys/Network88-HTML.git
+```
+
+Open `index.html` in a browser. That is all.
+
+## Privacy
+
+The site has no analytics and sets no cookies of its own. It loads its fonts from Google Fonts, and the features page embeds a
+YouTube video, so your browser connects to both.
+
+## Tech stack
+
+- **Pages**: HTML, CSS and plain JavaScript
+- **Fonts**: Roboto Mono, VT323 and Material Symbols from Google Fonts
+
+## Development
+
+- `index.html`, `features.html`, `releases.html`, `about-us.html`, `contact.html`: the pages
+- `css/network88.css`: the look of all pages
+- `js/Date.js`, `js/SwapIcon.js`: the clock and the moving icon
+- `images/`: app icons and the logos of GitHub and the app stores
+
+CI checks that the links between the files work and that the scripts have no syntax errors.
 
 ## Project status
 
-Stable / low activity
+Stable. Changes are rare. Known limits:
+
+- The releases page ends at version 0.2.1. Newer versions are in the [app's repository](https://github.com/pi0trdotsys/Network88-Android/releases).
+- The form on the contact page does not send messages. Use the e-mail address above it.
+- The old address of the site, `network88.000.pe`, no longer shows it.
 
 ## License
 
-MIT - see [LICENSE](LICENSE)
+MIT, see [LICENSE](LICENSE).
